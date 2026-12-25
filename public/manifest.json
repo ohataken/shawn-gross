@@ -4,7 +4,11 @@
   "description": "Shawn Gross",
   "version": "0.0.1",
   "permissions": [
-    "sidePanel"
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*"
   ],
   "background": {
     "service_worker": "background.js",
