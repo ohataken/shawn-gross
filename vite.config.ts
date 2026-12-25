@@ -8,6 +8,7 @@ export default defineConfig({
   build: {
     rolldownOptions: {
       input: {
+        side_panel: resolve(import.meta.dirname, 'pages/side_panel/index.html'),
         background: resolve(import.meta.dirname, 'src/background.ts'),
       },
       output: {
